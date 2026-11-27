@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <benchmark>
 <entries>
-</entry>
 <entry category="Airport" eid="44" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
 <originaltripleset>
 <otriple>Agra_Airport | elevation | "167.94"^^xsd:double</otriple>
