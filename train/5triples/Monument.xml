@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+<entries>
+<entry category="Monument" eid="1" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+<originaltripleset>
+<otriple>11th_Mississippi_Infantry_Monument | country | "United States"@en</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | region | Adams_County,_Pennsylvania</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | established | 2000</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | category | Contributing_property</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | municipality | Gettysburg,_Pennsylvania</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>11th_Mississippi_Infantry_Monument | country | "United States"</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | location | Adams_County,_Pennsylvania</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | established | 2000</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | category | Contributing_property</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | municipality | Gettysburg,_Pennsylvania</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id2">The 11th Mississippi Infantry Monument was established in 2000, and is considered a Contributing Property. It is located in the municipality of Gettysburg, in Adams County, Pennsylvania, USA.</lex>
+<lex comment="translated_bodo" lid="Id2_bodo">11थि मिसिसिपि इन्फेन्ट्री गोसोखां खाम्फाखौ 2000 मायथाइयाव गायसननाय जादोंमोन आरो बेखौ मोनसे हेफाजाब होग्रा सम्फथि मानिनाय जायो। बेयो आदमस काउन्टि, पेन्सिलभेनिया, इउ.एस.ए.नि गेटिसबर्गनि नोगोर खुंथाइयाव दं।</lex></entry>
+<entry category="Monument" eid="2" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+<originaltripleset>
+<otriple>11th_Mississippi_Infantry_Monument | country | "United States"@en</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | region | Adams_County,_Pennsylvania</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | state | "Pennsylvania"@en</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | established | 2000</otriple>
+<otriple>11th_Mississippi_Infantry_Monument | category | Contributing_property</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>11th_Mississippi_Infantry_Monument | country | "United States"</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | location | Adams_County,_Pennsylvania</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | state | "Pennsylvania"</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | established | 2000</mtriple>
+<mtriple>11th_Mississippi_Infantry_Monument | category | Contributing_property</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id1">The 11th Mississippi Infantry Monument was established in the year 2000 and is situated in Adams County, Pennsylvania, United States. The monument is categorised as a contributing property.</lex>
+<lex comment="translated_bodo" lid="Id1_bodo">11थि मिसिसिपि इन्फेन्ट्रि गोसोखां खाम्फाखौ 2000 मायथाइयाव गायसननाय जादोंमोन आरो बेयो आदाम्स काउन्टि, पेन्सिलभेनिया, जुथाइ रायजो आमेरिकायाव दं। बे गोसोखां खाम्फाखौ मोनसे बिहोमा होग्रा सम्फथि महरै थाखो राननाय जादों।</lex></entry>
+</entries>
+</benchmark>

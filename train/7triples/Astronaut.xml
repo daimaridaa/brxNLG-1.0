@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+<entries>
+<entry category="Astronaut" eid="1" shape="(X (X) (X) (X) (X) (X) (X) (X))" shape_type="sibling" size="7">
+<originaltripleset>
+<otriple>Alan_Bean | nationality | United_States</otriple>
+<otriple>Alan_Bean | occupation | Test_pilot</otriple>
+<otriple>Alan_Bean | almaMater | "UT Austin, B.S. 1955"@en</otriple>
+<otriple>Alan_Bean | birthPlace | Wheeler,_Texas</otriple>
+<otriple>Alan_Bean | timeInSpace | "100305.0"^^&lt;http://dbpedia.org/datatype/minute&gt;</otriple>
+<otriple>Alan_Bean | selection | 1963</otriple>
+<otriple>Alan_Bean | status | "Retired"@en</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>Alan_Bean | nationality | United_States</mtriple>
+<mtriple>Alan_Bean | occupation | Test_pilot</mtriple>
+<mtriple>Alan_Bean | almaMater | "UT Austin, B.S. 1955"</mtriple>
+<mtriple>Alan_Bean | birthPlace | Wheeler,_Texas</mtriple>
+<mtriple>Alan_Bean | timeInSpace | "100305.0"(minutes)</mtriple>
+<mtriple>Alan_Bean | selectedByNasa | 1963</mtriple>
+<mtriple>Alan_Bean | status | "Retired"</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id3">American Alan Bean was born in Wheeler, Texas. He graduated from UT Austin in 1955 with a B.S. and performed as a test pilot. He was chosen by NASA in 1963 and was in space 100305 minutes. He is retired now.</lex>
+<lex comment="translated_bodo" lid="Id3_bodo">आमेरिकानि एलन बीननि जोनोमा टेक्सासनि हुइलाराव जादोंमोन। बिथाङा इं 1955 मायथाइयाव इउ.टि. अस्टिननिफ्राय बि.एस.जों ग्रेजुवेट जादोंमोन आरो सासे आनजादारि पाइलट महरै खामानि मावदोंमोन। बिथाङा इं 1963 मायथाइयाव नासाजों सायख'जादोंमोन आरो 100305 मिनिटसिम अख्राङाव दंमोन। बिथाङा दा आजिरा लाबाय।</lex></entry>
+</entries>
+</benchmark>

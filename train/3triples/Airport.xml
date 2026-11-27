@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+<entries>
+<entry category="Airport" eid="44" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+<originaltripleset>
+<otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+<otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+<otriple>Uttar_Pradesh | isPartOf | Awadh</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>Agra_Airport | elevationAboveTheSeaLevel | 167.94</mtriple>
+<mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+<mtriple>Uttar_Pradesh | isPartOf | Awadh</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id1">Agra Airport is in Uttar Pradesh, Awadh, and is located at 167.94 metres above sea level.</lex>
+<lex comment="translated_bodo" lid="Id1_bodo">आग्रा बिरखं गाथोना उत्तर प्रदेश, अवधआव दं आरो लैथो थालानिफ्राय 167.94 मिटार गोजौआव दं।</lex></entry>
+<entry category="Airport" eid="45" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+<originaltripleset>
+<otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+<otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+<otriple>Uttar_Pradesh | isPartOf | Bundelkhand</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>Agra_Airport | elevationAboveTheSeaLevel | 167.94</mtriple>
+<mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+<mtriple>Uttar_Pradesh | isPartOf | Bundelkhand</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id3">Uttar Pradesh is part of Bundelkhand and is the location of Agra airport at 167.94 metres above sea level.</lex>
+<lex comment="translated_bodo" lid="Id3_bodo">उत्तर प्रदेशआ बुन्देलखण्डनि बाहागो आरो लैथो थालानिफ्राय 167.94 मिटार गोजौआव आग्रा बिरखं गाथोननि थावनि।</lex></entry>
+</entries>
+</benchmark>

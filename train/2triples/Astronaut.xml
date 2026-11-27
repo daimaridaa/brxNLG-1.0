@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+<entries>
+<entry category="Astronaut" eid="1" shape="(X (X) (X))" shape_type="sibling" size="2">
+<originaltripleset>
+<otriple>Alan_Bean | birthDate | "1932-03-15"</otriple>
+<otriple>Alan_Bean | almaMater | "UT Austin, B.S. 1955"</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>Alan_Bean | birthDate | "1932-03-15"</mtriple>
+<mtriple>Alan_Bean | almaMater | "UT Austin, B.S. 1955"</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id1">Alan Bean was born on March 15, 1932 and received a Bachelor of Science degree at the University of Texas at Austin in 1955.</lex>
+<lex comment="translated_bodo" lid="Id1_bodo">एलान बीननि जोनोमा 15 मार्च, 1932 मायथाइयाव जादोंमोन आरो बिथाङा इं 1955 मायथाइयाव अस्टिननि टेक्सास मुलुगसोलोंसालियाव बिगियाननि स्नातक दिग्रि मोन्नो हादोंमोन।</lex></entry>
+</entries>
+</benchmark>

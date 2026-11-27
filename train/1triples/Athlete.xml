@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+<entries>
+<entry category="Athlete" eid="1" shape="(X (X))" shape_type="NA" size="1">
+<originaltripleset>
+<otriple>A.C._Milan | league | Serie_A</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>A.C._Milan | league | Serie_A</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id1">A.C. Milan play in Serie A.</lex>
+<lex comment="translated_bodo" lid="Id1_bodo">ए.सि. मिलानआ सेरि एआव गेलेयो।</lex></entry>
+<entry category="Athlete" eid="2" shape="(X (X))" shape_type="NA" size="1">
+<originaltripleset>
+<otriple>A.C._Milan | manager | Siniša_Mihajlović</otriple>
+</originaltripleset>
+<modifiedtripleset>
+<mtriple>A.C._Milan | manager | Siniša_Mihajlović</mtriple>
+</modifiedtripleset>
+<lex comment="good" lid="Id3">Siniša Mihajlović is the manager of A. C. Milan.</lex>
+<lex comment="translated_bodo" lid="Id3_bodo">सिनिशा मिहाज्ल'भिकआ ए.सि. मिलाननि मेनेजार।</lex></entry>
+</entries>
+</benchmark>
